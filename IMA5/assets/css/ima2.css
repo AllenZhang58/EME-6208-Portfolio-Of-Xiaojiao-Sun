@@ -1,0 +1,254 @@
+* {
+	margin:0; 
+	padding:0; 
+	text-indent:0; 
+}
+			 
+.s1 { 
+	color: black; 
+	font-family:Arial, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 16pt; 
+	
+	padding-left: auto;
+	text-indent: 0pt;
+	text-align: center;
+}
+
+h4 { 
+	color: #404040; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 11pt; 
+	
+	padding-left: auto;
+	text-indent: 0pt;
+	text-align: center;
+}
+			
+h2 { 
+	color: black; 
+	font-family:Calibri, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 14pt; 
+	
+	padding-top: auto;
+	padding-left: auto;
+	text-indent: 0pt;
+	text-align: left;
+}
+
+p { 
+	color: black; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	font-size: 10pt; 
+	margin:0pt; 
+	
+	text-indent: 0pt;
+	text-align: left;
+	
+	padding-left: auto;
+	text-align: left;
+	text-indent: 2ch;
+}
+
+h3 { 
+	color: black; 
+	font-family:Calibri, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 12pt; 
+	
+	padding-left: auto;
+	text-indent: 0pt;
+	text-align: left;
+}
+
+.s2 { 
+	color: #036; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 9pt; 
+	
+	padding-left: ;text-indent: 0pt;text-align: left;
+}
+
+.s3 { 
+	color: #FFF; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 8pt; 
+}
+
+.s4 { 
+	color: black; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: bold; 
+	text-decoration: none; 
+	font-size: 8pt; 
+}
+
+.s5 { 
+	color: #036; 
+	font-family:Verdana, sans-serif; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	font-size: 8pt; 
+}
+
+.s6 { color: #036; font-family:Verdana, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 8pt; }
+
+.s7 { color: #F00; font-family:Verdana, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+.s8 { color: black; font-family:Cambria, serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+.s9 { color: #036; font-family:Verdana, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 8pt; }
+
+.s10 { color: black; font-family:Verdana, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+.s11 { color: #C00000; font-family:Verdana, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+.s12 { color: black; font-family:Verdana, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 8pt; }
+
+.s13 { color: #FFF; font-family:Calibri, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 11pt; }
+
+.s14 { color: black; font-family:Verdana, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+.s15 { color: black; font-family:Calibri, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 11pt; }
+
+.s16 { color: black; font-family:Calibri, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 11pt; }
+
+.s17 { color: black; font-family:Verdana, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+.s18 { color: #F00; font-family:Verdana, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 16pt; }
+
+h1 { color: black; font-family:Cambria, serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 16pt; }
+
+.s19 { color: black; font-family:Cambria, serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
+
+.s20 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+.s21 { color: #FFF; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
+
+.s22 { color: #4D4D4D; font-family:"Times New Roman", serif; font-style: italic; font-weight: bold; text-decoration: none; font-size: 12pt; }
+
+.s23 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+.s24 { color: black; font-family:"Times New Roman", serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 14pt; }
+
+.s25 { color: #4D4D4D; font-family:"Times New Roman", serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 14pt; }
+
+.s26 { color: black; font-family:Arial, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+.s27 { color: #4D4D4D; font-family:Cambria, serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+.s28 { color: black; font-family:Cambria, serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 14pt; }
+
+.s29 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 10pt; }
+
+.s30 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 10pt; }
+
+.s31 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 10pt; }
+
+.s32 { color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 10pt; }
+
+.s33 { color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 14pt; }
+
+.s34 { color: #4D4D4D; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 14pt; }
+
+.s35 { color: black; font-family:Arial, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+li {
+	display: block; 
+}
+
+#l1 {
+	padding-left: 0pt; 
+}
+
+#l1> li>*:first-child:before {
+	content: " "; 
+	color: black; 
+	font-family:Symbol, serif; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	font-size: 10pt; 
+}
+
+#l2, #l3, #l4, #l5 {
+	padding-left: 0pt; 
+}
+
+#l2> li>*:first-child:before {content: "* "; color: black; font-family:Verdana, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+
+/* {padding-left: 0pt; }*/
+
+#l3> li>*:first-child:before {content: " "; color: #316484; font-family:Symbol, serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+
+/*#l4 {padding-left: 0pt; }*/
+
+#l4> li>*:first-child:before {content: " "; color: #316484; font-family:Symbol, serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+
+/*#l5 {padding-left: 0pt; }*/
+
+#l5> li>*:first-child:before {content: " "; color: #316484; font-family:Symbol, serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 8pt; }
+
+
+#l6, #l7, #l8 {
+	padding-left: 0pt;counter-reset: h1 1; 
+}
+
+#l6> li>*:first-child:before {counter-increment: h1; content: counter(h1, decimal)". "; color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+#l6> li:first-child>*:first-child:before {counter-increment: h1 0;  }
+
+
+/*#l7 {padding-left: 0pt;counter-reset: i1 1; }*/
+
+#l7> li>*:first-child:before {counter-increment: i1; content: counter(i1, decimal)". "; color: black; font-family:Arial, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+
+#l7> li:first-child>*:first-child:before {counter-increment: i1 0;  }
+
+
+
+/*#l8 {	padding-left: 0pt;counter-reset: j1 1; }*/
+
+#l8> li>*:first-child:before {
+	counter-increment: j1; 
+	content: counter(j1, decimal)". "; 
+	color: black; 
+	font-family:Arial, sans-serif; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	font-size: 12pt; 
+}
+
+#l8> li:first-child>*:first-child:before {
+	counter-increment: j1 0;  
+}
+
+table, tbody {
+	vertical-align: middle; 
+	overflow: hidden; 
+}
